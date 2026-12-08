@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rumah Taman Ilmu OBF</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 48px 20px;
+      background: #eaf6f8;
+      color: #15383e;
+      font: 18px system-ui, sans-serif;
+    }
+    main {
+      max-width: 480px;
+      margin: auto;
+      padding: 28px;
+      background: white;
+      border-radius: 24px;
+    }
+    h1 {
+      margin: 0 0 24px;
+      font-size: 32px;
+    }
+    details {
+      margin-top: 12px;
+      border-radius: 12px;
+      background: #eaf6f8;
+    }
+    summary {
+      padding: 16px;
+      color: white;
+      background: #076571;
+      border-radius: 12px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    p {
+      margin: 0;
+      padding: 16px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Rumah Taman Ilmu OBF</h1>
+
+    <details>
+      <summary>Jadual Kelas</summary>
+      <p>Jadual kelas akan dimasukkan di sini.</p>
+    </details>
+
+    <details>
+      <summary>Nota &amp; Latihan</summary>
+      <p>Pautan nota dan latihan akan dimasukkan di sini.</p>
+    </details>
+  </main>
+</body>
+</html>
